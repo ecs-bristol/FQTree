@@ -10,6 +10,20 @@ XGBoost backend with Alkaid leaf quantization during hardware tracing.
 See [docs/backend_mapping.md](docs/backend_mapping.md) for the detailed mapping
 between FQTree, qxgb, Alkaid, Vivado, and Verilator.
 
+## Citation
+
+If you use FQtree in your research, please consider citing the following paper:
+
+```bibtex
+@inproceedings{que2026fqtree,
+  title={FQTree: Fine-grained Quantization and Hardware Generation of Boosted Decision Trees},
+  author={Que, Zhiqiang and Sun, Chang and Wang, Haiyang and Pamunuwa, Dinesh and Weerasekera, Roshan and Tang, Qijia and Zadeh, Bakhtiar and Luk, Wayne and Spiropulu, Maria},
+  booktitle={2026 IEEE 37th International Conference on Application-specific Systems, Architectures and Processors (ASAP)},
+  pages={57--64},
+  year={2026},
+  organization={IEEE}
+}
+```
 ## Installation
 
 Recommended conda setup:
@@ -166,3 +180,4 @@ New code should prefer:
 ```python
 from fqtree import FQTreeClassifier
 ```
+
